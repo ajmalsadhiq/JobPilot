@@ -1,0 +1,7 @@
+[auth]
+allowed_redirect_urls = [
+  "http://localhost:3000/api/auth/callback",
+  "http://127.0.0.1:3000/api/auth/callback",
+  "http://172.16.20.51:3000/api/auth/callback",
+  "https://jobpilot-codex.vercel.app/api/auth/callback"
+]
